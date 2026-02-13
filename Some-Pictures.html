@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Gallery</title>
+</head>
+<body>
+   
+     
+    <div class="gallery-container">
+        <div class="gallery-item">
+            <img src="/picture /1760318874962.jpg">
+            <div class="gallery-overlay">
+                <h3>Classmates</h3>
+                <p>Some of Good Person</p>
+            </div>
+        </div>
+        <div class="gallery-item">
+            <img src="/picture /IMG_20260113_140144_938.jpg" alt="epic">
+            <div class="gallery-overlay">
+                <h3>
+                Epic moment</h3>
+                <p>
+                they did not know this picture (⁠•⁠‿⁠•⁠)</p>
+            </div>
+        </div>
+        <div class="gallery-item">
+            <img src="/picture /Messenger_creation_E27CF509-3B87-4FEE-97FC-95EC85FFF633.jpeg" alt="foundation day">
+            <div class="gallery-overlay">
+                <h3>Foundation day</h3>
+                <p>places where the event is going</p>
+            </div>
+        </div>
+        <div class="gallery-item">
+            <img src="/picture /1768652649240.jpg" alt="cousin">
+            <div class="gallery-overlay">
+                <h3>My Best Best friend</h3>
+                <p>My favorite person</p>
+            </div>
+        </div>
+        <div class="gallery-item">
+            <img src="/picture /Messenger_creation_5FB9DD1E-2472-4106-BC0E-1258766CA754.jpeg" alt="foundation">
+            <div class="gallery-overlay">
+                <h3>Picture Moment in foundation day</h3>
+                <p>Picture para send sa parents</p>
+            </div>
+        </div>
+    
+        <div class="gallery-item">
+            <img src="/picture /e3b1ad74b66179044903c64b44c9e540_0.jpeg" alt="my pic">
+            <div class="gallery-overlay">
+                <h3>My self</h3>
+                <p>crazy lang walang magawa ♡⁠˖⁠꒰⁠ᵕ⁠༚⁠ᵕ⁠⑅⁠꒱</p>
+            </div>
+            
+        </div>
+                <div class="gallery-item">
+            <img src="/picture /IMG_20260129_161429_6.jpg" alt="dance">
+            <div class="gallery-overlay">
+                <h3>Dance Pic ng sumayaw </h3>
+                <p>picture ng sumayaw sa foundation</p>
+            </div>
+        </div>
+                <div class="gallery-item">
+            <img src="/picture /IMG_20260104_181843_428.jpg" alt="simba">
+            <div class="gallery-overlay">
+                <h3>Church</h3>
+                <p>nag simba kami</p>
+            </div>
+        </div>
+                <div class="gallery-item">
+            <img src="/picture /IMG_20260111_192608_264.jpg" alt="moon">
+            <div class="gallery-overlay">
+                <h3>Finding Moon</h3>
+                <p>Nawawa moon nung pina assignment</p>
+            </div>
+        </div>
+                <div class="gallery-item">
+            <img src="/picture /IMG_20251212_203703_3.jpg" alt="pusa">
+            <div class="gallery-overlay">
+                <h3>Cat</h3>
+                <p>makulit na pusa</p>
+            </div>
+        </div>
+                <div class="gallery-item">
+            <img src="/picture /IMG_20251225_184227_428.jpg" alt="gala">
+            <div class="gallery-overlay">
+                <h3>gala</h3>
+                <p>san Francisco</p>
+            </div>
+        </div>
+                <div class="gallery-item">
+            <img src="/haha/IMG_20251212_153507_382.jpg" alt="tea">
+            <div class="gallery-overlay">
+                <h3>milk tea</h3>
+                <p>Hindi nag paalam </p>
+            </div>
+        </div>
+                <div class="gallery-item">
+            <img src="/picture /IMG_20251205_141500_430.jpg" alt="pusa">
+            <div class="gallery-overlay">
+                <h3>Kambal na pusa</h3>
+                <p>inagawan akong pwesto</p>
+            </div>
+        </div>
+                <div class="gallery-item">
+            <img src="/picture /IMG_20251121_101613_131.jpg" alt="film">
+            <div class="gallery-overlay">
+                <h3>film viewing</h3>
+                <p>nag kasakit pag tapos</p>
+            </div>
+        </div>
+                <div class="gallery-item">
+            <img src="/haha/IMG_20251117_224228_382.jpg" alt="ayyy">
+            <div class="gallery-overlay">
+                <h3>Award</h3>
+                <p>masaya dahil naka tangap </p>
+            </div>
+        </div>
+    </div>     <button class="back-btn"
+     <a href="index.html"
+     onclick="history.back()">Back</button>
+    
+    <!--sana di masira ung mga link sa picture kase ayaw gumana ung link sa gallery ko kaya nag hanap akong website na gumagawa ng link sama picture ko -->
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+        body {
+            background-color: #f0f0f0;
+            padding: 2rem;
+            background-image: url("/haha/background blue.jpeg");
+        }
+        .gallery-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 1.5rem;
+        }
+        .gallery-item {
+            position: relative;
+            overflow: hidden;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            cursor: pointer;
+        }
+        .gallery-item img {
+            width: 100%;
+            height: 300px;
+            object-fit: cover;
+            transition: transform 0.5s ease;
+        }
+        .gallery-item:hover img {
+            transform: scale(1.1);
+        }
+        .gallery-overlay {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            padding: 1rem;
+            background: linear-gradient(transparent, rgba(0,0,0,0.7));
+            color: white;
+            transform: translateY(100%);
+            transition: transform 0.5s ease;
+        }
+        .gallery-item:hover .gallery-overlay {
+            transform: translateY(0);
+        }
+        .gallery-overlay h3 {
+            font-size: 1.2rem;
+            margin-bottom: 0.5rem;
+        }
+        .gallery-overlay p {
+            font-size: 0.9rem;
+            opacity: 0.8;
+        }
+        @media (max-width: 768px) {
+        .gallery-container {
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 1rem;
+            }
+            .gallery-item img {
+                height: 250px;
+            }
+                .back-btn {
+            padding: 10px 20px;
+            font-size: 16px;
+            cursor: pointer;
+            background-color:#4169E1;
+            border: 2px solid #4682b4;
+         }
+        
+    </style>
+</body>
+</html>
